@@ -1,0 +1,4 @@
+# Changes to CI workflows (and to this file) need approval from a code owner
+# other than the PR author before they can merge into the default branch.
+/.github/workflows/ @manntalati @adesai-24
+/.github/CODEOWNERS @manntalati @adesai-24
